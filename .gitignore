@@ -1,0 +1,42 @@
+# Compiled binary (same name as the module, so anchor it to the repo root)
+/get-latest-rpi-image
+*.exe
+
+# Go build and test artifacts
+*.test
+*.out
+*.prof
+
+# Downloaded and extracted images. The default -dir is the current working
+# directory, so running the tool from a checkout drops multi-gigabyte files
+# here. Never commit those.
+*.img
+*.img.xz
+*.img.partial
+*.xz
+*.bmap
+*.sha1
+*.sha256
+*.sig
+*.torrent
+
+# Vim
+*~
+*.swp
+*.swo
+[._]*.sw[a-p]
+Session.vim
+.netrwhist
+tags
+
+# Emacs
+\#*\#
+.\#*
+
+# Editors and IDEs
+.idea/
+.vscode/
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
